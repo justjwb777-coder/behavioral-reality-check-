@@ -53,25 +53,8 @@ Download this folder with `SKILL.md` at its root. If your assistant supports fol
 
 This is a worked illustration, not a recorded independent model test. Additional illustrations are in `examples.md`.
 
-## Test before submitting
 
-Use `tests.md`. Run each case in a separate fresh chat using only `SKILL.md` and the case's input. Do not show the model the expected behaviors before it answers. Save outputs and score them afterward. Re-test any case affected by instruction changes. Report actual model/version, date, results, and limitations; do not describe supplied examples as independent testing.
 
-The initial package includes worked examples and test criteria. Independent fresh-chat behavioral validation remains to be performed. Structural checks alone do not establish reliability.
-
-## Share on GitHub and your website
-
-1. Create a repository named `behavioral-reality-check` in your GitHub account.
-2. Upload the four Markdown files, keeping them together at the repository root.
-3. Add your recorded test results after running the fresh-chat tests. Use synthetic or public examples; do not publish private personal or client material.
-4. Check that a visitor can read the README and download `SKILL.md`.
-5. Link the repository from a short website case study explaining the problem, your design decisions, what testing found, and what you changed.
-
-Choose a license before inviting unrestricted reuse or modification; a public repository alone does not grant broad reuse rights. No license or public publication has been selected or performed by this package.
-
-## Scope and limitations
-
-The skill reviews assumptions. It does not establish whether underlying legal, scientific, or other factual claims are correct, guarantee outcomes, diagnose people, or replace professional judgment. Its usefulness depends on the supplied context and the model running it. A longer review is not automatically a better one.
 
 ## Project credit
 
