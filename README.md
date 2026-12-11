@@ -58,4 +58,4 @@ This is a worked illustration, not a recorded independent model test. Additional
 
 ## Project credit
 
-Concept: the project owner. Drafting and packaging: developed with AI assistance. Before submission, personalize this credit and describe your own testing and revisions accurately. No prior conversation is required to run the skill.
+Concept: Jeremy W. Bryant. Drafting and packaging: developed with AI assistance. 
